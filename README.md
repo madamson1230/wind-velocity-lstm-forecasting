@@ -52,9 +52,9 @@ The tuned model cut error by about **11%**. LSTM training isn't seeded, so resul
 
 | File | Contents |
 |---|---|
-| `notebooks/wind_lstm_forecasting.ipynb` | Data prep, LSTM model, training, and evaluation, with outputs |
-| `reports/Wind_Forecasting_Report.pdf` | Written report |
-| `reports/Wind_Forecasting_Presentation.pdf` | Presentation slides |
+| `wind_lstm_forecasting.ipynb` | Data prep, LSTM model, training, and evaluation, with outputs |
+| `Wind_Forecasting_Report.pdf` | Written report |
+| `Wind_Forecasting_Presentation.pdf` | Presentation slides |
 | `images/` | Charts from the notebook |
 
 ## Data
